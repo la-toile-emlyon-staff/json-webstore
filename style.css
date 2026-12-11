@@ -254,11 +254,10 @@ h3 {
   background: var(--surface);
   border: 0;
   border-radius: 50%;
-  opacity: 0;
 }
 
-.product-card:hover .favorite-button,
-.product-card:focus-within .favorite-button { opacity: 1; }
+.product-card:hover .favorite-button-wrapper,
+.product-card:focus-within .favorite-button-wrapper { display: block; }
 
 .product-info { padding: var(--space); }
 .product-brand { color: var(--primary); font-size: 13px; font-weight: 600; }
